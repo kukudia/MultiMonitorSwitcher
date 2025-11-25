@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Git_projects\\C#\\MultiMonitorSwitcher\\MultiMonitorSwitcher\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F95C28C0-A2F1-4BBD-91BB-FB761D1BFAF8}|MultiMonitorSwitcher.csproj|d:\\git_projects\\c#\\multimonitorswitcher\\multimonitorswitcher\\trayapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F95C28C0-A2F1-4BBD-91BB-FB761D1BFAF8}|MultiMonitorSwitcher.csproj|solutionrelative:trayapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F95C28C0-A2F1-4BBD-91BB-FB761D1BFAF8}|MultiMonitorSwitcher.csproj|d:\\git_projects\\c#\\multimonitorswitcher\\multimonitorswitcher\\multimonitorswitcher.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F95C28C0-A2F1-4BBD-91BB-FB761D1BFAF8}|MultiMonitorSwitcher.csproj|solutionrelative:multimonitorswitcher.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F95C28C0-A2F1-4BBD-91BB-FB761D1BFAF8}|MultiMonitorSwitcher.csproj|d:\\git_projects\\c#\\multimonitorswitcher\\multimonitorswitcher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F95C28C0-A2F1-4BBD-91BB-FB761D1BFAF8}|MultiMonitorSwitcher.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F95C28C0-A2F1-4BBD-91BB-FB761D1BFAF8}|MultiMonitorSwitcher.csproj|d:\\git_projects\\c#\\multimonitorswitcher\\multimonitorswitcher\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F95C28C0-A2F1-4BBD-91BB-FB761D1BFAF8}|MultiMonitorSwitcher.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MultiMonitorSwitcher",
+              "DocumentMoniker": "D:\\Git_projects\\C#\\MultiMonitorSwitcher\\MultiMonitorSwitcher\\MultiMonitorSwitcher.csproj",
+              "RelativeDocumentMoniker": "MultiMonitorSwitcher.csproj",
+              "ToolTip": "D:\\Git_projects\\C#\\MultiMonitorSwitcher\\MultiMonitorSwitcher\\MultiMonitorSwitcher.csproj",
+              "RelativeToolTip": "MultiMonitorSwitcher.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-25T00:33:00.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrayApp.cs",
+              "DocumentMoniker": "D:\\Git_projects\\C#\\MultiMonitorSwitcher\\MultiMonitorSwitcher\\TrayApp.cs",
+              "RelativeDocumentMoniker": "TrayApp.cs",
+              "ToolTip": "D:\\Git_projects\\C#\\MultiMonitorSwitcher\\MultiMonitorSwitcher\\TrayApp.cs",
+              "RelativeToolTip": "TrayApp.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAAAJgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T00:26:02.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Git_projects\\C#\\MultiMonitorSwitcher\\MultiMonitorSwitcher\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Git_projects\\C#\\MultiMonitorSwitcher\\MultiMonitorSwitcher\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T00:24:45.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\Git_projects\\C#\\MultiMonitorSwitcher\\MultiMonitorSwitcher\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\Git_projects\\C#\\MultiMonitorSwitcher\\MultiMonitorSwitcher\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T00:23:47.77Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

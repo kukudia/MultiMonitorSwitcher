@@ -1,0 +1,16 @@
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\bin\Debug\net8.0-windows\MultiMonitorSwitcher.exe
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\bin\Debug\net8.0-windows\MultiMonitorSwitcher.deps.json
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\bin\Debug\net8.0-windows\MultiMonitorSwitcher.runtimeconfig.json
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\bin\Debug\net8.0-windows\MultiMonitorSwitcher.dll
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\bin\Debug\net8.0-windows\MultiMonitorSwitcher.pdb
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\obj\Debug\net8.0-windows\MultiMonitorSwitcher.Form1.resources
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\obj\Debug\net8.0-windows\MultiMonitorSwitcher.csproj.GenerateResource.cache
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\obj\Debug\net8.0-windows\MultiMonitorSwitcher.GeneratedMSBuildEditorConfig.editorconfig
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\obj\Debug\net8.0-windows\MultiMonitorSwitcher.AssemblyInfoInputs.cache
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\obj\Debug\net8.0-windows\MultiMonitorSwitcher.AssemblyInfo.cs
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\obj\Debug\net8.0-windows\MultiMonitorSwitcher.csproj.CoreCompileInputs.cache
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\obj\Debug\net8.0-windows\MultiMonitorSwitcher.dll
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\obj\Debug\net8.0-windows\refint\MultiMonitorSwitcher.dll
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\obj\Debug\net8.0-windows\MultiMonitorSwitcher.pdb
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\obj\Debug\net8.0-windows\MultiMonitorSwitcher.genruntimeconfig.cache
+D:\Git_projects\C#\MultiMonitorSwitcher\MultiMonitorSwitcher\obj\Debug\net8.0-windows\ref\MultiMonitorSwitcher.dll
